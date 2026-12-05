@@ -1,0 +1,13 @@
+---
+title: "Recall & Roll: Benchmarking How Embodied Agents Remember, Act, and Update Memory"
+collection: publications
+category: manuscripts
+permalink: /publication/recall-and-roll
+date: 2026-12-05
+venue: 'Under Review'
+authors: 'Taewoong Kang, <u>Junha Hyung</u>, Jaeyoon Han, Dohyun Lee, Sungwon Hwang, Min-Jung Kim, Jungsoo Lee, Juntae Lee, Kyuwoong Hwang, Fatih Porikli, Jaegul Choo'
+header:
+  teaser: papers/recall-and-roll.jpg
+---
+
+<img src="/images/papers/recall-and-roll.jpg" style="width:100%" alt="">
