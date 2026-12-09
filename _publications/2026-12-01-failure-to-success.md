@@ -9,9 +9,6 @@ authors: '<u>Junha Hyung</u>*, Hyojin Jang*, Jaegul Choo (* equal contribution)'
 video: /images/papers/cutstitch.mp4
 header:
   teaser: papers/cutstitch_poster.jpg
-links:
-  - name: 'project page'
-    url: 'https://junhahyung.github.io/FailureToSuccess/'
 ---
 
 <video autoplay loop muted playsinline poster="/images/papers/cutstitch_poster.jpg" style="width:100%">
