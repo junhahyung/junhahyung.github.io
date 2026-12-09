@@ -4,11 +4,14 @@ collection: publications
 category: manuscripts
 permalink: /publication/data-efficient-realtime-world-models
 date: 2026-09-01
-venue: 'Under Review'
-authors: 'Raluca Stevenson, David Bignell, Jennifer C. White, Tabish Rashid, Emanuele Aiello, Mariya Hendriksen, <u>Junha Hyung</u>, Sadegh Aliakbarian, Abdelhak Lemkhenter, Marko Tot, Katja Hofmann, Sarah Parisot'
+venue: 'arXiv preprint'
+authors: 'Raluca Stevenson, David Bignell, Jennifer C. White, Tabish Rashid, Emanuele Aiello, Mariya Hendriksen, <u>Junha Hyung</u>, Sadegh Aliakbarian, Abdelhak Lemkhenter, Marko Tot, Katja Hofmann, Sarah Parisot (Microsoft Research)'
 video: /images/papers/dertwm.mp4
 header:
   teaser: papers/dertwm_poster.png
+links:
+  - name: 'paper'
+    url: 'https://arxiv.org/abs/2611.22497'
 ---
 
 <video autoplay loop muted playsinline style="width:100%">
