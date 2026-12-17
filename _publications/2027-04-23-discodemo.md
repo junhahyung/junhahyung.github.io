@@ -1,10 +1,10 @@
 ---
 title: "DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning"
 collection: publications
-category: manuscripts
+category: conferences
 permalink: /publication/discodemo
-date: 2026-10-23
-venue: 'arXiv preprint'
+date: 2027-04-23
+venue: 'Fifteenth International Conference on Learning Representations (ICLR)'
 authors: 'Minho Park, Kinam Kim, Donghu Kim, Byungkun Lee, Dongyoon Hwang, Yongjae Shin, <u>Junha Hyung</u>, Hojoon Lee, Jaegul Choo'
 video: /images/papers/discodemo.mp4
 header:
